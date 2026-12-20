@@ -1,0 +1,14 @@
+{
+  "name": "eh-fanatik-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EH FanatiK Vienna ice hockey club website (2026/27)",
+  "scripts": {
+    "build": "node build.cjs",
+    "sync": "node sync.cjs",
+    "start": "node build.cjs && node server.cjs"
+  },
+  "dependencies": {
+    "playwright": "^1.66.1"
+  }
+}
